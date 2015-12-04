@@ -1,0 +1,5 @@
+- Sends SMS with location to up-to 5 contacts
+- Contact Picker instead of manual contact input
+- Minimal UI
+- Call Emergency Numbers
+- Microsoft Band 2 and Android Wear Support
