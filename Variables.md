@@ -1,0 +1,1 @@
+//TODO: Explain all the variables used in the apps here:
