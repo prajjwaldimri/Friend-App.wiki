@@ -1,5 +1,5 @@
-Welcome to the Friend-App wiki!
+### Welcome to the Friend-App wiki!
 
-Still a work in progress.
+**Still a work in progress.**
 
 
