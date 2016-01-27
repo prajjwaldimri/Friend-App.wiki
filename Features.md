@@ -1,5 +1,7 @@
 - Sends SMS with location to up-to 5 contacts
-- Contact Picker instead of manual contact input
-- Minimal UI
-- Call Emergency Numbers
+- Flat UI
+- Calls Emergency Numbers
 - Microsoft Band 2 and Android Wear Support
+- Facebook and Twitter Integration
+- Action Center Integration (Limited functionality in Windows)
+- Lockscreen Integration (Android only)
