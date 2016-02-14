@@ -1,0 +1,1 @@
+setOnClickListener():- Allow user to perform click action in controls.
