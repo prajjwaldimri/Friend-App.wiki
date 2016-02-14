@@ -4,7 +4,7 @@
 
 * startActivityForResult():- Start intent after click action.
 
-* onActivityResult():- Perform result code after intent.
+* onActivityResult():- Getting result from an Activity.
 
 * decodeFile():- Decode the data chosen from directory.
 
