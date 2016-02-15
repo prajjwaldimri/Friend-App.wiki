@@ -1,10 +1,16 @@
 ### HomePage
-* storeImage():- Use for store image in given location. // user define method
 
-* retrieve():- Use to retrieve the image from the location, where it is store. // user define method
+* getPathFromCameraData():- Use to select picture from the camera or gallery.
+
+* retrieve():- Use to retrieve the image from the location, where it is store.
+
+* storeImage():- Use for create directory, where the image will be store.
+
 
 ***  
 
 ### SettingPage
+
+* contactPicker():- Pick a contact from contact list and set it into textfield.
 
 ***
