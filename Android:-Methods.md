@@ -11,6 +11,6 @@
 
 ### SettingPage
 
-* contactPicker():- Pick a contact from contact list and set it into textfield.
+* contactPicker():- Pick a contact from contact list and set the details (name and number) into textfield.
 
 ***
