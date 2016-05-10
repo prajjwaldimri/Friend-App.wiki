@@ -1,4 +1,4 @@
-- Sends SMS with location to up-to 5 contacts
+- Sends your GPS location via SMS to up-to 5 contacts
 - Flat UI
 - Calls Emergency Numbers
 - Microsoft Band 2 and Android Wear Support
